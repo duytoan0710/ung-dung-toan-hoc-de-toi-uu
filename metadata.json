@@ -1,0 +1,5 @@
+{
+  "name": "Ứng Dụng Toán Học Tối Ưu",
+  "description": "Một ứng dụng web giáo dục trực quan, trình bày các khái niệm về ứng dụng toán học để giải quyết các bài toán tối ưu, bao gồm việc sử dụng đạo hàm và quy hoạch tuyến tính.",
+  "requestFramePermissions": []
+}
